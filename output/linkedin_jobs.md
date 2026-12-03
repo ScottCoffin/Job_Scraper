@@ -1,52 +1,32 @@
 # 🔥 LinkedIn — Environmental / Toxicology Roles
-*Last updated: 2026-12-02 15:39 UTC*
+*Last updated: 2026-12-03 21:36 UTC*
 
-**11 new role(s)** since last run · 11 total in last 1h
+**6 new role(s)** since last run · 6 total in last 1h
 
-### [Scientist I/II, Investigative Toxicology](https://www.linkedin.com/jobs/view/4487839601/) — Motion Recruitment
-- 📍 **Location:** South San Francisco, CA
-- 🕒 **Posted:** 2026-12-02
+### [Environmental Scientist](https://www.linkedin.com/jobs/view/4491703107/) — Bechtel Corporation
+- 📍 **Location:** California, United States
+- 💰 **Salary:** $104,720 - $141,680 annually
+- 🕒 **Posted:** 2026-12-03
 
-### [Environmental Specialist](https://www.linkedin.com/jobs/view/4480280239/) — Targa Resources
-- 📍 **Location:** Artesia, NM
-- 🕒 **Posted:** 2026-12-02
+### [Environmental Health Safety Specialist](https://www.linkedin.com/jobs/view/4492610941/) — Resource Logistics Inc.
+- 📍 **Location:** Hopkinton, MA
+- 🕒 **Posted:** 2026-12-03
 
-### [Assistant Environmental Scientist - Environmental Studies (Atlanta)](https://www.linkedin.com/jobs/view/4488638281/) — Burns & McDonnell
-- 📍 **Location:** Atlanta, GA
-- 🕒 **Posted:** 2026-12-02
+### [Senior Environmental Scientist/Project Manager - DFW and Houston](https://www.linkedin.com/jobs/view/4498249143/) — Quiddity
+- 📍 **Location:** Dallas, TX
+- 🕒 **Posted:** 2026-12-03
 
-### [Lead Consultant, (Site Investigation and Remediation)](https://www.linkedin.com/jobs/view/4472747738/) — WSP in the U.S.
-- 📍 **Location:** Portland, OR
-- 💰 **Salary:** $94,600 - $125,000
-- 🕒 **Posted:** 2026-12-02
+### [Environmental Scientist](https://www.linkedin.com/jobs/view/4479253450/) — Bechtel Corporation
+- 📍 **Location:** California, United States
+- 💰 **Salary:** $127,112 - $171,976 annually
+- 🕒 **Posted:** 2026-12-03
 
-### [Environmental Health Safety Specialist](https://www.linkedin.com/jobs/view/4488645286/) — Aspen Aerogels
-- 📍 **Location:** Providence County, RI
-- 🕒 **Posted:** 2026-12-02
+### [Environmental Scientist or Specialist - Journeyman](https://www.linkedin.com/jobs/view/4498237560/) — Cherokee Federal
+- 📍 **Location:** Anchorage, AK
+- 💰 **Salary:** $85,000 – $90,000
+- 🕒 **Posted:** 2026-12-03
 
-### [Environmental Specialist](https://www.linkedin.com/jobs/view/4480283165/) — Targa Resources
-- 📍 **Location:** Midland, TX
-- 🕒 **Posted:** 2026-12-02
-
-### [GHD Graduate Program 2026/27 - WA - Graduate Hydrology and Water Resources](https://www.linkedin.com/jobs/view/4469712551/) — GHD
-- 📍 **Location:** Perth, Western Australia, Australia
-- 🕒 **Posted:** 2026-12-02
-
-### [Lead Consultant, (Site Investigation and Remediation)](https://www.linkedin.com/jobs/view/4472747737/) — WSP in the U.S.
-- 📍 **Location:** Tigard, OR
-- 💰 **Salary:** $94,600 - $125,000
-- 🕒 **Posted:** 2026-12-02
-
-### [Entry Level Chemical Regulatory Analyst](https://www.linkedin.com/jobs/view/4488633449/) — Pace® Analytical Services
-- 📍 **Location:** Cleveland, OH
-- 🕒 **Posted:** 2026-12-02
-
-### [Environmental Specialist](https://www.linkedin.com/jobs/view/4497663711/) — Triumvirate Environmental
-- 📍 **Location:** Norwood, MA
-- 💰 **Salary:** $24 USD - $25 USD
-- 🕒 **Posted:** 2026-12-02
-
-### [Environmental Scientist II - Wetland Delineator](https://www.linkedin.com/jobs/view/4414041669/) — Bowman Consulting
-- 📍 **Location:** Herndon, VA
-- 💰 **Salary:** $84,000 - $105,000
-- 🕒 **Posted:** 2026-12-02
+### [ENVIRONMENTAL HEALTH TRAINER (PROVISIONAL) - 40011000](https://www.linkedin.com/jobs/view/4498252120/) — Durham County Government
+- 📍 **Location:** Durham, NC
+- 💰 **Salary:** $59,879.00 - $101,722.00
+- 🕒 **Posted:** 2026-12-03
