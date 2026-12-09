@@ -1,49 +1,73 @@
 # 🔥 LinkedIn — Environmental / Toxicology Roles
-*Last updated: 2026-12-09 13:50 UTC*
+*Last updated: 2026-12-09 20:01 UTC*
 
-**10 new role(s)** since last run · 10 total in last 1h
+**15 new role(s)** since last run · 15 total in last 1h
 
-### [Water Agency Senior Environmental Specialist - Tribal Liaison](https://www.linkedin.com/jobs/view/4500279837/) — County of Sonoma
-- 📍 **Location:** Santa Rosa, CA
+### [Environmental Scientist I](https://www.linkedin.com/jobs/view/4491179412/) — HydroGeoLogic, Inc.
+- 📍 **Location:** Helena, MT
+- 💰 **Salary:** $43,509.00/yr - $60,912.00/yr
 - 🕒 **Posted:** 2026-12-09
 
-### [Advisor/ Senior Advisor, Safety Assessment and Investigative Toxicology](https://www.linkedin.com/jobs/view/4483745875/) — Eli Lilly and Company
-- 📍 **Location:** Boston, MA
-- 💰 **Salary:** $129,000 - $231,000
+### [Specialist I, Water Quality](https://www.linkedin.com/jobs/view/4500437179/) — Liberty
+- 📍 **Location:** Merrick, NY
+- 💰 **Salary:** $63,000.00- $85,000.00 per year
 - 🕒 **Posted:** 2026-12-09
 
-### [Air Quality Scientist](https://www.linkedin.com/jobs/view/4491418931/) — SLR Consulting
-- 📍 **Location:** Lakewood, CO
-- 💰 **Salary:** $65,000 - $80,000
+### [Environmental Compliance & Safety Manager](https://www.linkedin.com/jobs/view/4497984962/) — Piping Rock Health Products
+- 📍 **Location:** Vancouver, WA
+- 💰 **Salary:** $110,000.00/yr - $145,000.00/yr
 - 🕒 **Posted:** 2026-12-09
 
-### [Principal Air Quality Consultant](https://www.linkedin.com/jobs/view/4483825681/) — SLR Consulting
-- 📍 **Location:** Anchorage, AK
+### [Environmental Specialist I, II & III](https://www.linkedin.com/jobs/view/4490808796/) — Williams
+- 📍 **Location:** Charlottesville, VA
 - 🕒 **Posted:** 2026-12-09
 
-### [Safety - Environmental Compliance Specialist](https://www.linkedin.com/jobs/view/4491721845/) — Holder Construction
-- 📍 **Location:** Fort Wayne, IN
+### [Environmental Specialist I, II or III](https://www.linkedin.com/jobs/view/4490809697/) — Williams
+- 📍 **Location:** Duluth, GA
 - 🕒 **Posted:** 2026-12-09
 
-### [Associate, Environmental Health Safety & Sustainability](https://www.linkedin.com/jobs/view/4500277396/) — L3Harris Technologies
-- 📍 **Location:** Salt Lake City, UT
+### [Group Leader III/IV Microbiology- Environmental Monitoring](https://www.linkedin.com/jobs/view/4500421938/) — Eurofins
+- 📍 **Location:** Raleigh, NC
 - 🕒 **Posted:** 2026-12-09
 
-### [Risk Assessment Practice Leader](https://www.linkedin.com/jobs/view/4491192396/) — Burns & McDonnell
-- 📍 **Location:** Minneapolis, MN
-- 💰 **Salary:** $165,000.00-320,000.00
+### [Environmental Specialist 2 (20039016)](https://www.linkedin.com/jobs/view/4498653984/) — State of Ohio
+- 📍 **Location:** Bowling Green, OH
 - 🕒 **Posted:** 2026-12-09
 
-### [Watershed Coordinator](https://www.linkedin.com/jobs/view/4491014089/) — Harris County
-- 📍 **Location:** Houston, TX
+### [Sr. Environmental Specialist](https://www.linkedin.com/jobs/view/4418881747/) — CPS, Inc.
+- 📍 **Location:** Monument, NM
+- 💰 **Salary:** $90,000 - $130,000
 - 🕒 **Posted:** 2026-12-09
 
-### [Research Scientist III - Electrochemical Safety Research Insitute](https://www.linkedin.com/jobs/view/4421285015/) — UL Research Institutes
-- 📍 **Location:** Houston, TX
-- 💰 **Salary:** $89,602.01-$123,202.76
+### [Water Resources Project Manager](https://www.linkedin.com/jobs/view/4409902696/) — Dewberry
+- 📍 **Location:** Owings Mills, MD
 - 🕒 **Posted:** 2026-12-09
 
-### [Indoor Air Quality Expert](https://www.linkedin.com/jobs/view/4500401025/) — IICRC
-- 📍 **Location:** Mount Airy, MD
-- 💰 **Salary:** $72,000–$100,000
+### [Junior Environmental Scientist](https://www.linkedin.com/jobs/view/4494679423/) — APTIM
+- 📍 **Location:** Cincinnati, OH
+- 💰 **Salary:** $33.65 - $37.50 Per Hour
+- 🕒 **Posted:** 2026-12-09
+
+### [Hazardous Materials Inspector I](https://www.linkedin.com/jobs/view/4498625100/) — Commonwealth of Kentucky
+- 📍 **Location:** Louisville, KY
+- 💰 **Salary:** $3,035.50 - $4,553.26 Monthly
+- 🕒 **Posted:** 2026-12-09
+
+### [Environmental Health Safety Specialist](https://www.linkedin.com/jobs/view/4500446398/) — Belcan
+- 📍 **Location:** Clayton, NC
+- 💰 **Salary:** $60.00/hr - $74.00/hr
+- 🕒 **Posted:** 2026-12-09
+
+### [Environmental Health Safety Specialist](https://www.linkedin.com/jobs/view/4498310330/) — Belcan
+- 📍 **Location:** Davenport, IA
+- 🕒 **Posted:** 2026-12-09
+
+### [Environmental Health Safety Specialist](https://www.linkedin.com/jobs/view/4498312432/) — Cabot Corporation
+- 📍 **Location:** Nashua, NH
+- 💰 **Salary:** $82,700 to $113,800
+- 🕒 **Posted:** 2026-12-09
+
+### [Environmental Health Safety Specialist](https://www.linkedin.com/jobs/view/4500456276/) — Arrowhead Talent Solutions
+- 📍 **Location:** Louisville, KY
+- 💰 **Salary:** $66,000.00/yr - $90,000.00/yr
 - 🕒 **Posted:** 2026-12-09
