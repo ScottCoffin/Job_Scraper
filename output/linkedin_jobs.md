@@ -1,41 +1,49 @@
 # 🔥 LinkedIn — Environmental / Toxicology Roles
-*Last updated: 2026-12-09 06:29 UTC*
+*Last updated: 2026-12-09 13:50 UTC*
 
-**9 new role(s)** since last run · 9 total in last 1h
+**10 new role(s)** since last run · 10 total in last 1h
 
-### [Human Health and Ecological Risk Assessor](https://www.linkedin.com/jobs/view/4500200304/) — Bering Straits Native Corporation (BSNC)
-- 📍 **Location:** Folsom, CA
+### [Water Agency Senior Environmental Specialist - Tribal Liaison](https://www.linkedin.com/jobs/view/4500279837/) — County of Sonoma
+- 📍 **Location:** Santa Rosa, CA
 - 🕒 **Posted:** 2026-12-09
 
-### [Lead Risk Assessor](https://www.linkedin.com/jobs/view/4499073817/) — ITbility
-- 📍 **Location:** Melbourne, Victoria, Australia
+### [Advisor/ Senior Advisor, Safety Assessment and Investigative Toxicology](https://www.linkedin.com/jobs/view/4483745875/) — Eli Lilly and Company
+- 📍 **Location:** Boston, MA
+- 💰 **Salary:** $129,000 - $231,000
 - 🕒 **Posted:** 2026-12-09
 
-### [PFAS Project Manager](https://www.linkedin.com/jobs/view/4497925172/) — Airservices Australia
-- 📍 **Location:** Dirranbandi, Queensland, Australia
+### [Air Quality Scientist](https://www.linkedin.com/jobs/view/4491418931/) — SLR Consulting
+- 📍 **Location:** Lakewood, CO
+- 💰 **Salary:** $65,000 - $80,000
 - 🕒 **Posted:** 2026-12-09
 
-### [Team Manager - Water Resources](https://www.linkedin.com/jobs/view/4497906745/) — AECOM
-- 📍 **Location:** Gold Coast, Queensland, Australia
+### [Principal Air Quality Consultant](https://www.linkedin.com/jobs/view/4483825681/) — SLR Consulting
+- 📍 **Location:** Anchorage, AK
 - 🕒 **Posted:** 2026-12-09
 
-### [Team Manager - Water Resources](https://www.linkedin.com/jobs/view/4497916510/) — AECOM
-- 📍 **Location:** Sunshine Coast, Queensland, Australia
+### [Safety - Environmental Compliance Specialist](https://www.linkedin.com/jobs/view/4491721845/) — Holder Construction
+- 📍 **Location:** Fort Wayne, IN
 - 🕒 **Posted:** 2026-12-09
 
-### [Area Director, Safety & Environmental Protection](https://www.linkedin.com/jobs/view/4500214361/) — WM
+### [Associate, Environmental Health Safety & Sustainability](https://www.linkedin.com/jobs/view/4500277396/) — L3Harris Technologies
+- 📍 **Location:** Salt Lake City, UT
+- 🕒 **Posted:** 2026-12-09
+
+### [Risk Assessment Practice Leader](https://www.linkedin.com/jobs/view/4491192396/) — Burns & McDonnell
+- 📍 **Location:** Minneapolis, MN
+- 💰 **Salary:** $165,000.00-320,000.00
+- 🕒 **Posted:** 2026-12-09
+
+### [Watershed Coordinator](https://www.linkedin.com/jobs/view/4491014089/) — Harris County
 - 📍 **Location:** Houston, TX
 - 🕒 **Posted:** 2026-12-09
 
-### [Water Resources Project Manager](https://www.linkedin.com/jobs/view/4499309078/) — AE2S (Advanced Engineering and Environmental Services, LLC)
-- 📍 **Location:** Billings, MT
+### [Research Scientist III - Electrochemical Safety Research Insitute](https://www.linkedin.com/jobs/view/4421285015/) — UL Research Institutes
+- 📍 **Location:** Houston, TX
+- 💰 **Salary:** $89,602.01-$123,202.76
 - 🕒 **Posted:** 2026-12-09
 
-### [Environmental Health Specialist](https://www.linkedin.com/jobs/view/4493940240/) — Forensic Analytical Consulting Services, Inc.
-- 📍 **Location:** Modesto, CA
-- 💰 **Salary:** $22.00/hr - $25.00/hr
-- 🕒 **Posted:** 2026-12-09
-
-### [Environmental Monitoring Microbiology Lab Group Leader](https://www.linkedin.com/jobs/view/4500236255/) — Eurofins PSS Insourcing Solutions
-- 📍 **Location:** Lebanon, TN
+### [Indoor Air Quality Expert](https://www.linkedin.com/jobs/view/4500401025/) — IICRC
+- 📍 **Location:** Mount Airy, MD
+- 💰 **Salary:** $72,000–$100,000
 - 🕒 **Posted:** 2026-12-09
