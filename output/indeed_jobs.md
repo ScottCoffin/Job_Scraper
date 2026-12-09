@@ -1,35 +1,45 @@
 # 🟦 Indeed — Environmental / Toxicology Roles
-*Last updated: 2026-12-05 03:54 UTC*
+*Last updated: 2026-12-09 13:51 UTC*
 
-**5 new role(s)** since last run · 5 total in last 24h
+**6 new role(s)** since last run · 6 total in last 24h
 
-### [Water Quality Specialist](https://www.indeed.com/viewjob?jk=fd55a5b33e653ebe) — City of Simi Valley
-- 📍 **Location:** Simi Valley, CA, USA
-- 💰 **Salary:** $108k–$131k/yr
+### [SENIOR ENVIRONMENTAL SCIENTIST (SUPERVISORY)](https://www.indeed.com/viewjob?jk=238f6e91bfc9aad3) — Department Of Food & Agriculture
+- 📍 **Location:** CA, USA
+- 💰 **Salary:** $11k–$13k/mo
 - **Work mode:** On-site
 - **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-05
+- 🕒 **Posted:** 2026-12-09
 
-### [ENVIRONMENTAL SCIENTIST](https://www.indeed.com/viewjob?jk=d65160059b1e698e) — DEPARTMENT OF WATER RESOURCES
+### [ENVIRONMENTAL SCIENTIST](https://www.indeed.com/viewjob?jk=c48093bfb9e16aa1) — DEPARTMENT OF FISH AND WILDLIFE
 - 📍 **Location:** CA, USA
 - 💰 **Salary:** $4551–$9787/mo
 - **Work mode:** On-site
-- 🕒 **Posted:** 2026-12-04
+- **Job type:** fulltime
+- 🕒 **Posted:** 2026-12-08
 
-### [Environmental Scientist Management](https://www.indeed.com/viewjob?jk=bbf9bf820807a794) — Stantec
-- 📍 **Location:** Portland, OR, USA
+### [SENIOR ENVIRONMENTAL SCIENTIST (SPECIALIST)](https://www.indeed.com/viewjob?jk=f445060dfbdc5468) — DEPARTMENT OF FISH AND WILDLIFE
+- 📍 **Location:** CA, USA
+- 💰 **Salary:** $8055–$11k/mo
 - **Work mode:** On-site
 - **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-04
+- 🕒 **Posted:** 2026-12-08
 
-### [Scientific Director - Project Toxicologist](https://www.indeed.com/viewjob?jk=00c442f3aadac71e) — Amgen
-- 📍 **Location:** Remote, USA
-- 💰 **Salary:** $211k–$286k/yr
-- **Work mode:** Remote in-state eligible
-- 🕒 **Posted:** 2026-12-05
+### [Senior Environmental Scientist/Compliance Specialist (Remote)](https://www.indeed.com/viewjob?jk=a08d16879bba184b) — Tetra Tech
+- 📍 **Location:** Diamond Bar, CA, USA
+- 💰 **Salary:** $90k–$110k/yr
+- **Work mode:** On-site
+- 🕒 **Posted:** 2026-12-08
 
-### [Asst Research Scientist/Engin - Occupational and Environmental Health](https://www.indeed.com/viewjob?jk=7b7a6051fb38bc1a) — The University of Iowa
-- 📍 **Location:** Iowa City, IA, USA
-- **Work mode:** Remote in-state eligible
+### [Environmental Protection Specialist](https://www.indeed.com/viewjob?jk=fcb804658d2beeed) — Federal Emergency Management Agency
+- 📍 **Location:** Oakland, CA, USA
+- 💰 **Salary:** $77k–$145k/yr
+- **Work mode:** On-site
+- **Job type:** temporary, parttime, fulltime
+- 🕒 **Posted:** 2026-12-09
+
+### [Hazardous Materials Specialist I/II](https://www.indeed.com/viewjob?jk=9cb84e0befbaeb9d) — County of Santa Barbara
+- 📍 **Location:** Santa Barbara, CA, USA
+- 💰 **Salary:** $79k–$108k/yr
+- **Work mode:** On-site
 - **Job type:** fulltime
-- 🕒 **Posted:** 2026-12-04
+- 🕒 **Posted:** 2026-12-08
