@@ -1,21 +1,13 @@
 # 🔥 LinkedIn — Environmental / Toxicology Roles
-*Last updated: 2026-12-12 11:39 UTC*
+*Last updated: 2026-12-13 10:01 UTC*
 
-**4 new role(s)** since last run · 4 total in last 1h
+**2 new role(s)** since last run · 2 total in last 1h
 
-### [Lead Environmental Scientist](https://www.linkedin.com/jobs/view/4439413700/) — GHD
-- 📍 **Location:** Houston, TX
-- 🕒 **Posted:** 2026-12-12
+### [ENVIRONMENTAL HEALTH SUPERVISOR II - 40001159](https://www.linkedin.com/jobs/view/4501757787/) — Durham County Government
+- 📍 **Location:** Durham, NC
+- 💰 **Salary:** $88,468.00 - $150,289.00
+- 🕒 **Posted:** 2026-12-13
 
-### [Environmental Scientist 2](https://www.linkedin.com/jobs/view/4439481530/) — HDR
-- 📍 **Location:** Corpus Christi, TX
-- 🕒 **Posted:** 2026-12-12
-
-### [Senior Environmental Scientist – Field Operations](https://www.linkedin.com/jobs/view/4492811420/) — Onterris
-- 📍 **Location:** Loveland, CO
-- 💰 **Salary:** $110,000 to $130,000
-- 🕒 **Posted:** 2026-12-12
-
-### [Water Resources - Project Manager](https://www.linkedin.com/jobs/view/4457990604/) — Ardurra
-- 📍 **Location:** Knoxville, TN
-- 🕒 **Posted:** 2026-12-12
+### [72D Environmental Scientist](https://www.linkedin.com/jobs/view/4500597955/) — DC Army National Guard
+- 📍 **Location:** Norman, OK
+- 🕒 **Posted:** 2026-12-13
