@@ -1,9 +1,6 @@
 # 🔥 LinkedIn — Environmental / Toxicology Roles
-*Last updated: 2026-12-19 23:45 UTC*
+*Last updated: 2026-12-20 02:12 UTC*
 
-**1 new role(s)** since last run · 1 total in last 1h
+**0 new role(s)** since last run · 0 total in last 1h
 
-### [Environmental Specialist](https://www.linkedin.com/jobs/view/4504376664/) — SpaceX
-- 📍 **Location:** Hawthorne, CA
-- 💰 **Salary:** $33.00 - $39.00
-- 🕒 **Posted:** 2026-12-19
+No new roles since the last run.
