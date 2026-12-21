@@ -1,5 +1,5 @@
 # ☕ HiringCafe — Environmental / Toxicology Roles
-*Last updated: 2026-12-21 00:40 UTC*
+*Last updated: 2026-12-21 08:25 UTC*
 
 **0 new role(s)** since last run · 0 total in last 30d
 
