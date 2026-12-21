@@ -1,6 +1,8 @@
 # 🔥 LinkedIn — Environmental / Toxicology Roles
-*Last updated: 2026-12-21 04:08 UTC*
+*Last updated: 2026-12-21 08:25 UTC*
 
-**0 new role(s)** since last run · 0 total in last 1h
+**1 new role(s)** since last run · 1 total in last 1h
 
-No new roles since the last run.
+### [Associate Project Manager, Environmental Compliance](https://www.linkedin.com/jobs/view/4502770961/) — The AES Corporation
+- 📍 **Location:** California, United States
+- 🕒 **Posted:** 2026-12-21
