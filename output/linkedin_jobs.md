@@ -1,40 +1,46 @@
 # 🔥 LinkedIn — Environmental / Toxicology Roles
-*Last updated: 2026-12-22 02:32 UTC*
+*Last updated: 2026-12-22 06:42 UTC*
 
 **9 new role(s)** since last run · 9 total in last 1h
 
-### [Environmental Scientist](https://www.linkedin.com/jobs/view/4505115455/) — ExxonMobil
-- 📍 **Location:** Spring, TX
+### [Senior Program Manager, Global Packaging & Environmental Compliance](https://www.linkedin.com/jobs/view/4503138001/) — Palo Alto Networks
+- 📍 **Location:** California, United States
+- 💰 **Salary:** $122,400.00 - $198,000.00/yr
 - 🕒 **Posted:** 2026-12-22
 
-### [PH Environmental Health Specialist/Supervisor IV](https://www.linkedin.com/jobs/view/4504402030/) — Georgia Department of Public Health
-- 📍 **Location:** Clayton, GA
+### [Assistant Water Quality Researcher](https://www.linkedin.com/jobs/view/4505111211/) — The University of Kansas
+- 📍 **Location:** Lawrence, KS
 - 🕒 **Posted:** 2026-12-22
 
-### [Environmental Specialist](https://www.linkedin.com/jobs/view/4502463370/) — CAMS
-- 📍 **Location:** Sullivan, IN
+### [Entry-Level Environmental Scientist](https://www.linkedin.com/jobs/view/4502495048/) — AECOM
+- 📍 **Location:** Stevens Point, WI
+- 💰 **Salary:** $50000 to $60000
 - 🕒 **Posted:** 2026-12-22
 
-### [Full-time Faculty, Geology and Environmental Science](https://www.linkedin.com/jobs/view/4505129155/) — Dallas College
-- 📍 **Location:** Texas, United States
+### [Environmental Health &amp;#038; Safety Specialist](https://www.linkedin.com/jobs/view/4505128968/) — Evergreen Engineering® Inc.
+- 📍 **Location:** Manchester, NH
 - 🕒 **Posted:** 2026-12-22
 
-### [Water Resources - Senior Project Manager](https://www.linkedin.com/jobs/view/4505113784/) — OHM Advisors
-- 📍 **Location:** Cleveland, OH
+### [Air Quality Scientist](https://www.linkedin.com/jobs/view/4504408756/) — AECOM
+- 📍 **Location:** Orange, CA
+- 💰 **Salary:** $85000 to $107000
 - 🕒 **Posted:** 2026-12-22
 
-### [Water Resources - Senior Project Manager](https://www.linkedin.com/jobs/view/4505126286/) — OHM Advisors
-- 📍 **Location:** Akron metropolitan area, OH
+### [Air Quality Specialist](https://www.linkedin.com/jobs/view/4505141917/) — BioSpace
+- 📍 **Location:** Kankakee, IL
+- 💰 **Salary:** $136,000 - $161,000
 - 🕒 **Posted:** 2026-12-22
 
-### [Project Manager - Drinking Water](https://www.linkedin.com/jobs/view/4504402112/) — HDR
-- 📍 **Location:** Ann Arbor, MI
+### [Risk Assessment Scientist](https://www.linkedin.com/jobs/view/4505160114/) — BioSpace
+- 📍 **Location:** Indianapolis, IN
+- 💰 **Salary:** $153,000 - $264,000
 - 🕒 **Posted:** 2026-12-22
 
-### [Project Manager - Drinking Water](https://www.linkedin.com/jobs/view/4504400207/) — HDR
-- 📍 **Location:** Detroit, MI
+### [Environmental Science, Associate Specialist](https://www.linkedin.com/jobs/view/4505140921/) — Southern California Edison (SCE)
+- 📍 **Location:** Rosemead, CA
+- 💰 **Salary:** $34.33/hr - $51.54/hr
 - 🕒 **Posted:** 2026-12-22
 
-### [Environmental Scientist / NEPA Specialist](https://www.linkedin.com/jobs/view/4505132287/) — Apex Companies
-- 📍 **Location:** Bend, OR
+### [Environmental Health &amp;#038; Safety Specialist](https://www.linkedin.com/jobs/view/4505142968/) — Marquette Board of Light and Power
+- 📍 **Location:** Manchester, NH
 - 🕒 **Posted:** 2026-12-22
