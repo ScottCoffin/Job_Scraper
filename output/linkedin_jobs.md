@@ -1,48 +1,40 @@
 # 🔥 LinkedIn — Environmental / Toxicology Roles
-*Last updated: 2026-12-21 12:51 UTC*
+*Last updated: 2026-12-22 02:32 UTC*
 
 **9 new role(s)** since last run · 9 total in last 1h
 
-### [Integrated Watershed Management Business Class Lead for Water Resource Plan Formulation](https://www.linkedin.com/jobs/view/4444619627/) — HDR
-- 📍 **Location:** Pasadena, CA
-- 💰 **Salary:** $160,000-$250,000
-- 🕒 **Posted:** 2026-12-21
+### [Environmental Scientist](https://www.linkedin.com/jobs/view/4505115455/) — ExxonMobil
+- 📍 **Location:** Spring, TX
+- 🕒 **Posted:** 2026-12-22
 
-### [Integrated Watershed Management Business Class Lead for Water Resource Plan Formulation](https://www.linkedin.com/jobs/view/4444621593/) — HDR
-- 📍 **Location:** Portland, OR
-- 💰 **Salary:** $160,000-$250,000
-- 🕒 **Posted:** 2026-12-21
+### [PH Environmental Health Specialist/Supervisor IV](https://www.linkedin.com/jobs/view/4504402030/) — Georgia Department of Public Health
+- 📍 **Location:** Clayton, GA
+- 🕒 **Posted:** 2026-12-22
 
-### [Air Quality Consultant](https://www.linkedin.com/jobs/view/4496309609/) — Arup
-- 📍 **Location:** Melbourne, Victoria, Australia
-- 🕒 **Posted:** 2026-12-21
+### [Environmental Specialist](https://www.linkedin.com/jobs/view/4502463370/) — CAMS
+- 📍 **Location:** Sullivan, IN
+- 🕒 **Posted:** 2026-12-22
 
-### [Geologist/Environmental Scientist](https://www.linkedin.com/jobs/view/4481868687/) — Arcadis
-- 📍 **Location:** Lenexa, KS
-- 💰 **Salary:** $49,680- $74,520
-- 🕒 **Posted:** 2026-12-21
+### [Full-time Faculty, Geology and Environmental Science](https://www.linkedin.com/jobs/view/4505129155/) — Dallas College
+- 📍 **Location:** Texas, United States
+- 🕒 **Posted:** 2026-12-22
 
-### [Field Geologist/Environmental Scientist](https://www.linkedin.com/jobs/view/4485077337/) — Arcadis
-- 📍 **Location:** Tulsa, OK
-- 💰 **Salary:** $68,400 - $102,600
-- 🕒 **Posted:** 2026-12-21
+### [Water Resources - Senior Project Manager](https://www.linkedin.com/jobs/view/4505113784/) — OHM Advisors
+- 📍 **Location:** Cleveland, OH
+- 🕒 **Posted:** 2026-12-22
 
-### [Geologist/Environmental Scientist](https://www.linkedin.com/jobs/view/4484338162/) — Arcadis
-- 📍 **Location:** Houston, TX
-- 💰 **Salary:** $55,200- $82,800
-- 🕒 **Posted:** 2026-12-21
+### [Water Resources - Senior Project Manager](https://www.linkedin.com/jobs/view/4505126286/) — OHM Advisors
+- 📍 **Location:** Akron metropolitan area, OH
+- 🕒 **Posted:** 2026-12-22
 
-### [Environmental Scientist/Geologist](https://www.linkedin.com/jobs/view/4501684006/) — Arcadis
-- 📍 **Location:** Sandy Hook, CT
-- 💰 **Salary:** $55,204-$82,805
-- 🕒 **Posted:** 2026-12-21
+### [Project Manager - Drinking Water](https://www.linkedin.com/jobs/view/4504402112/) — HDR
+- 📍 **Location:** Ann Arbor, MI
+- 🕒 **Posted:** 2026-12-22
 
-### [Environmental Analyst](https://www.linkedin.com/jobs/view/4477774836/) — Meta
-- 📍 **Location:** San Francisco, CA
-- 💰 **Salary:** $132,000.00/yr - $188,000.00/yr
-- 🕒 **Posted:** 2026-12-21
+### [Project Manager - Drinking Water](https://www.linkedin.com/jobs/view/4504400207/) — HDR
+- 📍 **Location:** Detroit, MI
+- 🕒 **Posted:** 2026-12-22
 
-### [Principal Consultant, Sediment Chemistry & Remediation](https://www.linkedin.com/jobs/view/4502878851/) — ERM
-- 📍 **Location:** Seattle, WA
-- 💰 **Salary:** $113,200–$161,000
-- 🕒 **Posted:** 2026-12-21
+### [Environmental Scientist / NEPA Specialist](https://www.linkedin.com/jobs/view/4505132287/) — Apex Companies
+- 📍 **Location:** Bend, OR
+- 🕒 **Posted:** 2026-12-22
