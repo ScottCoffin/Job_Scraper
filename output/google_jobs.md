@@ -1,15 +1,14 @@
 # 🔎 Google Jobs — Environmental / Toxicology Roles
-*Last updated: 2026-12-23 03:48 UTC*
+*Last updated: 2026-12-23 10:54 UTC*
 
-**2 new role(s)** since last run · 2 total in last 24h
+**2 new role(s)** since last run · 3 total in last 24h
 
-### [Environmental Specialist](https://www.linkedin.com/jobs/view/environmental-specialist-at-confidential-job-4504476107?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic) — Confidential Job
-- 📍 **Location:** Victorville, CA
-- 💰 **Salary:** 75K–90K a year
+### [Environmental Scientist](https://us.trabajo.org/job-4023-0b78726846a6bcea4d7df5f392602ca6?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic) — Apex Companies
+- 📍 **Location:** Bend, OR
 - **Job type:** Full-time
 - 🕒 **Posted:** 2026-12-23
 
-### [Environmental Specialist](https://www.mortenson.com/careers/hq-business-support/environmental-specialist-22859?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic) — Mortenson
-- 📍 **Location:** Portland, OR
+### [Environmental Scientist NEPA Specialist](https://www.talent.com/view?id=651559030176746729&utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic) — Apex Companies
+- 📍 **Location:** Bend, OR (+1 other)
 - **Job type:** Full-time
 - 🕒 **Posted:** 2026-12-23
