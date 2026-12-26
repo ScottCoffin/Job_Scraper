@@ -4760,3 +4760,4 @@
 {"job_count": 1, "run_attempt": "1", "run_id": "51875810567", "timestamp": "2026-12-26T02:31:04Z", "workflow": "linkedin"}
 {"job_count": 2, "run_attempt": "1", "run_id": "51914447193", "timestamp": "2026-12-26T08:58:53Z", "workflow": "linkedin"}
 {"job_count": 0, "run_attempt": "1", "run_id": "51925248105", "timestamp": "2026-12-26T09:03:19Z", "workflow": "google_jobs"}
+{"job_count": 0, "run_attempt": "1", "run_id": "51926007146", "timestamp": "2026-12-26T09:08:20Z", "workflow": "indeed"}
