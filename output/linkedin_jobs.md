@@ -1,6 +1,9 @@
 # 🔥 LinkedIn — Environmental / Toxicology Roles
-*Last updated: 2026-12-25 21:46 UTC*
+*Last updated: 2026-12-26 02:31 UTC*
 
-**0 new role(s)** since last run · 0 total in last 1h
+**1 new role(s)** since last run · 1 total in last 1h
 
-No new roles since the last run.
+### [Consulting Partner, Environmental Compliance](https://www.linkedin.com/jobs/view/4504274615/) — ERM
+- 📍 **Location:** Irvine, CA
+- 💰 **Salary:** $171,000 - $217,000
+- 🕒 **Posted:** 2026-12-26
