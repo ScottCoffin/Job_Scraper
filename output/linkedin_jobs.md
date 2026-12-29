@@ -1,9 +1,14 @@
 # 🔥 LinkedIn — Environmental / Toxicology Roles
-*Last updated: 2026-12-28 08:25 UTC*
+*Last updated: 2026-12-29 02:36 UTC*
 
-**1 new role(s)** since last run · 1 total in last 1h
+**2 new role(s)** since last run · 2 total in last 1h
 
-### [Principal Environmental Scientist / Regional Leader – South East QLD](https://www.linkedin.com/jobs/view/4505547889/) — ALRA | Australia’s Leading Recruitment Agency
-- 📍 **Location:** Brisbane, Queensland, Australia
-- 💰 **Salary:** $200,000.00/yr - A$225,000.00/yr
-- 🕒 **Posted:** 2026-12-28
+### [Senior Environmental Scientist (Supervisory)](https://www.linkedin.com/jobs/view/4506875911/) — CalRecycle
+- 📍 **Location:** Sacramento, CA
+- 💰 **Salary:** $10,854.00/mo - $13,493.00/mo
+- 🕒 **Posted:** 2026-12-29
+
+### [Environmental Specialist I/II/III - Industrial Pretreatment](https://www.linkedin.com/jobs/view/4506825440/) — City of Orlando Careers
+- 📍 **Location:** Orlando, FL
+- 💰 **Salary:** $24.45-$31.18
+- 🕒 **Posted:** 2026-12-29
