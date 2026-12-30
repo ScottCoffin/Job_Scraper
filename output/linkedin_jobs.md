@@ -1,19 +1,32 @@
 # 🔥 LinkedIn — Environmental / Toxicology Roles
-*Last updated: 2026-12-29 09:10 UTC*
+*Last updated: 2026-12-30 03:35 UTC*
 
-**3 new role(s)** since last run · 3 total in last 1h
+**6 new role(s)** since last run · 6 total in last 1h
 
-### [Certified Industrial Hygienist - Built Environment & Exposure Assessment | CA Lead & Asbestos Credentials Required](https://www.linkedin.com/jobs/view/4380109222/) — EFI Global
-- 📍 **Location:** Los Angeles, CA
-- 💰 **Salary:** $130,000 - $150,000
+### [Environmental Chemist](https://www.linkedin.com/jobs/view/4507322380/) — APTIM
+- 📍 **Location:** San Diego, CA
+- 💰 **Salary:** $35.00 to $40.00 per hour
+- 🕒 **Posted:** 2026-12-30
+
+### [Environmental Health Specialist - Waste Water/Solid Waste](https://www.linkedin.com/jobs/view/4505323717/) — Allegheny County
+- 📍 **Location:** Pittsburgh, PA
+- 🕒 **Posted:** 2026-12-30
+
+### [Air Pollution Specialist](https://www.linkedin.com/jobs/view/4507314720/) — California Air Resources Board
+- 📍 **Location:** California, United States
+- 💰 **Salary:** $5,918.00/mo - $11,455.00/mo
+- 🕒 **Posted:** 2026-12-30
+
+### [Compliance Specialist Air Quality](https://www.linkedin.com/jobs/view/4507318556/) — APTIM
+- 📍 **Location:** South Carolina, United States
+- 💰 **Salary:** $87,000 to $99,000 per year
+- 🕒 **Posted:** 2026-12-30
+
+### [(Senior) Director, Toxicology](https://www.linkedin.com/jobs/view/4505539845/) — Prolynx
+- 📍 **Location:** Emeryville, CA
 - 🕒 **Posted:** 2026-12-29
 
-### [Safety Health & Environmental Specialist](https://www.linkedin.com/jobs/view/4503701788/) — Generis Tek Inc
-- 📍 **Location:** Racine, WI
-- 💰 **Salary:** $30.00/hr - $35.00/hr
-- 🕒 **Posted:** 2026-12-29
-
-### [Environmental Scientist](https://www.linkedin.com/jobs/view/4437319038/) — GHD
-- 📍 **Location:** Long Beach, CA
-- 💰 **Salary:** $72,019 - $120,011,
+### [Lead Consultant, Environmental Compliance and Due Diligence](https://www.linkedin.com/jobs/view/4506656165/) — Ramboll
+- 📍 **Location:** Irvine, CA
+- 💰 **Salary:** $85,000 - $98,000 per year
 - 🕒 **Posted:** 2026-12-29
